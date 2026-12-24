@@ -1,5 +1,7 @@
 # CareerConnect
 
+**Live website** [Open CareerConnect](https://venu178.github.io/careerconnect/)
+
 A modern, responsive job portal built with React.js and Vite. CareerConnect helps candidates discover opportunities and gives recruiters tools to manage job listings.
 
 ## Tech Stack
